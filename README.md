@@ -6,6 +6,8 @@ recover afterward, and how species, region, tree size and competition shape
 both. Each tree's annual growth comes from tree-ring cores, detrended and matched
 to a drought index (12-month SPEI) for its site.
 
+![Drought response measured from tree rings: growth reduction in the drought year and recovery deficit afterward, relative to predicted growth](images/drought%20measurements%20new.svg)
+
 Published as: Bohner, T. & Diez, J. (2021). Tree resistance and recovery from
 drought mediated by multiple abiotic and biotic processes across a large
 geographic gradient. *Science of the Total Environment* 789: 147744.
